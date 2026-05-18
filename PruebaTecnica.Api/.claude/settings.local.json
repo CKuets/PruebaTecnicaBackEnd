@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:chatgpt.com)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Skill(anthropic-skills:pdf)",
+      "Skill(anthropic-skills:pdf:*)",
+      "Bash(dir \"C:\\\\Users\\\\Admin\\\\Downloads\\\\\" /b)",
+      "PowerShell(Get-ChildItem -Path $env:USERPROFILE\\\\Downloads | Select-Object -ExpandProperty Name)",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\Admin\\\\source\\\\repos\\\\PruebaTecnica\\\\PruebaTecnica.Api\\\\Database\" -Force)",
+      "Read(//c/Users/Admin/source/repos/PruebaTecnica/**)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet test *)",
+      "Skill(anthropic-skills:docx)",
+      "Skill(anthropic-skills:docx:*)",
+      "Bash(npm --version)",
+      "Bash(npx @angular/cli version)",
+      "Bash(ng version *)",
+      "Bash(npm install *)",
+      "Read(//c/Users/Admin/source/repos/**)",
+      "Bash(ng new *)",
+      "Bash(ng generate *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\source\\\\repos\\\\PruebaTecnicaFront\\\\src\\\\app\\\\core\\\\models\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\source\\\\repos\\\\PruebaTecnicaFront\\\\src\\\\app\\\\core\\\\services\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Admin\\\\source\\\\repos\\\\PruebaTecnicaFront\\\\src\\\\app\\\\core\\\\interceptors\")",
+      "Bash(npx ng *)",
+      "Bash(sqlcmd -?)",
+      "Bash(dotnet restore *)",
+      "Bash(dotnet run *)",
+      "Bash(npm start *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(sqlcmd -S \"EVEREST-CM-9\\\\MSSQLSERVER01\" -d PruebaTecnicaDB -Q \"UPDATE Patients SET lastName = N'Martínez' WHERE PatientId = 1;\")",
+      "Bash(Preguntas\")",
+      "PowerShell(Test-Path \"C:\\\\Users\\\\Admin\\\\Downloads\"; [System.IO.Directory]::Exists\\(\"C:\\\\Users\\\\Admin\\\\Downloads\"\\))",
+      "PowerShell([System.IO.Directory]::GetFiles\\(\"C:\\\\Users\\\\Admin\\\\Downloads\"\\) | ForEach-Object { $_ })",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:5039/api/medicos\" -UseBasicParsing; $r.StatusCode; \\($r.Content | ConvertFrom-Json\\).data | Format-Table medicoId, nombre, especialidad)"
+    ]
+  }
+}
